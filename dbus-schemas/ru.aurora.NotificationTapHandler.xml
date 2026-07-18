@@ -1,0 +1,10 @@
+<!-- SPDX-FileCopyrightText: 2025 Open Mobile Platform LLC <community@omp.ru> -->
+<!-- SPDX-License-Identifier: BSD-3-Clause -->
+
+<node name="/ru/aurora/NotificationTapHandler">
+  <interface name="ru.aurora.NotificationTapHandler">
+    <method name="handleNotificationTap">
+      <arg name="push" type="a{sv}" direction="in"/>
+    </method>
+  </interface>
+</node>
